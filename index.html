@@ -1,231 +1,107 @@
-﻿<!DOCTYPE html>
-<html>
-
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>Happy Monthversarry Sayang</title>
-    <meta name="description" content="I Love You Unlimited Anisa Aulia">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.8.3/jquery.min.js" integrity="sha512-J9QfbPuFlqGD2CYVCa6zn8/7PEgZnGpM5qtFOBZgwujjDnG5w5Fjx46YzqvIh/ORstcj7luStvvIHkisQi5SKw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.9.2/jquery-ui.min.js" integrity="sha512-cViKBZswH231Ui53apFnPzem4pvG8mlCDrSyZskDE9OK2gyUd/L08e1AC0wjJodXYZ1wmXEuNimN1d3MWG7jaQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://kit.fontawesome.com/a14ae32021.js" crossorigin="anonymous"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>This one is for my LOVEE</title>
 
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/font-awesome.css">
 
-    <script src="js/flipbook.min.js"></script>
+<style type="text/css">
+@font-face {
+	font-family: digit;
+	src: url('digital-7_mono.ttf') format("truetype");
+}
+</style>
+<link href="css/default.css" type="text/css" rel="stylesheet">
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/garden.js"></script>
+<script type="text/javascript" src="js/functions.js"></script>
 
-    <!-- Added Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(135deg, 
-                #667eea 0%, 
-                #764ba2 25%, 
-                #f093fb 50%, 
-                #f5576c 75%, 
-                #4facfe 100%);
-            background-size: 400% 400%;
-            animation: gradientShift 15s ease infinite;
-            min-height: 100vh;
-            font-family: 'Poppins', sans-serif;
-            overflow-x: hidden;
-            position: relative;
-        }
-
-        @keyframes gradientShift {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        /* Floating Hearts Animation */
-        .floating-hearts {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: -1;
-        }
-
-        .floating-heart {
-            position: absolute;
-            color: rgba(255, 192, 203, 0.3);
-            font-size: 20px;
-            animation: float 8s infinite linear;
-        }
-
-        @keyframes float {
-            0% {
-                transform: translateY(100vh) rotate(0deg);
-                opacity: 0;
-            }
-            10% {
-                opacity: 1;
-            }
-            90% {
-                opacity: 1;
-            }
-            100% {
-                transform: translateY(-100px) rotate(360deg);
-                opacity: 0;
-            }
-        }
-
-        /* Container styling for flipbook */
-        #container {
-            position: relative;
-            z-index: 10;
-            backdrop-filter: blur(10px);
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 30px;
-            padding: 20px;
-            box-shadow: 
-                0 20px 40px rgba(0, 0, 0, 0.1),
-                inset 0 1px 0 rgba(255, 255, 255, 0.2);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            margin: 40px auto;
-            max-width: 90%;
-            animation: contentGlow 3s ease-in-out infinite alternate;
-        }
-
-        @keyframes contentGlow {
-            from {
-                box-shadow: 
-                    0 20px 40px rgba(0, 0, 0, 0.1),
-                    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-                    0 0 20px rgba(255, 255, 255, 0.1);
-            }
-            to {
-                box-shadow: 
-                    0 20px 40px rgba(0, 0, 0, 0.1),
-                    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-                    0 0 40px rgba(255, 255, 255, 0.3);
-            }
-        }
-
-        /* Cursor Trail Effect */
-        .cursor-trail {
-            position: fixed;
-            width: 8px;
-            height: 8px;
-            background: radial-gradient(circle, #ff6b6b, transparent);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0.7;
-            animation: trailFade 0.8s ease-out forwards;
-        }
-
-        @keyframes trailFade {
-            to {
-                opacity: 0;
-                transform: scale(2);
-            }
-        }
-
-        /* Additional styling for flipbook pages to enhance romantic theme */
-        .flipbook-page {
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        }
-    </style>
-
-    <script type="text/javascript">
-        $(document).ready(function () {
-            $("#container").flipBook({
-                pages: [{
-                        src: "images/book2/page1.jpg",
-                        thumb: "images/book2/thumb1.jpg",
-                        title: "Cover"
-                    },
-                    {
-                        src: "images/book2/page2.jpg",
-                        thumb: "images/book2/thumb2.jpg",
-                        title: "Page two"
-                    },
-                    {
-                        src: "images/book2/page3.jpg",
-                        thumb: "images/book2/thumb3.jpg",
-                        title: "Page three"
-                    },
-                    {
-                        src: "images/book2/page4.jpg",
-                        thumb: "images/book2/thumb4.jpg",
-                        title: "Page four"
-                    },
-                    {
-                        src: "images/book2/page5.jpg",
-                        thumb: "images/book2/thumb5.jpg",
-                        title: "Page four"
-                    },
-                    {
-                        src: "images/book2/page6.jpg",
-                        thumb: "images/book2/thumb6.jpg",
-                        title: "Last Page, But I Love You Unlimited Anisa Aulia"
-                    }
-                ]
-            });
-
-            // Add floating hearts animation
-            createFloatingHearts();
-            
-            // Add cursor trail effect
-            addCursorTrail();
-        });
-
-        // Function to create floating hearts
-        function createFloatingHearts() {
-            const heartsContainer = $('<div class="floating-hearts"></div>');
-            $('body').append(heartsContainer);
-            
-            setInterval(function() {
-                const heart = $('<div class="floating-heart">♥</div>');
-                heart.css({
-                    left: Math.random() * window.innerWidth + 'px',
-                    animationDuration: (Math.random() * 3 + 5) + 's',
-                    fontSize: (Math.random() * 20 + 15) + 'px'
-                });
-                heartsContainer.append(heart);
-                
-                setTimeout(function() {
-                    heart.remove();
-                }, 8000);
-            }, 300);
-        }
-
-        // Function to add cursor trail effect
-        function addCursorTrail() {
-            $(document).mousemove(function(e) {
-                const trail = $('<div class="cursor-trail"></div>');
-                trail.css({
-                    left: e.pageX + 'px',
-                    top: e.pageY + 'px'
-                });
-                $('body').append(trail);
-                
-                setTimeout(function() {
-                    trail.remove();
-                }, 800);
-            });
-        }
-    </script>
 </head>
 
 <body>
-    <div id="container"></div>
-</body>
 
+<div id="mainDiv">
+	<div id="content">
+		<div id="code">
+			<span class="comments">/**</span><br />
+			<span class="space"/><span class="comments">*REMINDER</span><br />
+			<span class="space"/><span class="comments">*/</span><br />
+			Hai kamu, sayangkuu~ ♡<br />
+			Masih inget nggak, pertama kali kita ketemu? >< <br />
+			<span class="comments"></span><br />
+			Since that day, anak ini berubah sedikit demi sedikit <br />
+			<span class="comments"></span><br />
+			padahal dulu sangat amat cuek dan jutek lo <br />
+			<span class="comments">// Senyummu, suaramu, kata2mu~</span><br />
+			Semuanya nyangkut di hati aku ♡<br />
+			Semakin hari, rasa ini makin kuat >< <br />
+			Dari bodo amat, jadi cinta tulus~ <br />
+			Kita udah jauh jalan bareng, kan?<br />
+			Kadang ada marah2 kecil, hihi >< <br />
+			<span class="comments">// dan mungkin bakal ada lagi~</span><br />
+			Tapi aku yakin, kita selalu balik lebih kuat ♡<br />
+			<br>
+			<br>
+			Pokoknya aku cuma mau bilang:<br />
+			Sayang, aku bakal cintain kamu selamanya >< ♡ <br />
+			<br>
+			<br>
+			Kalo kamu mau tau suami aku, tinggal klik hati di bawah ya >< ♡ <br />
+			<br>
+			<span id="heartspan">
+			<a href="image.jpeg"><i class="fas fa-heart" id="icon"></i></a>
+			</span>
+		</div>
+
+		<div id="loveHeart">
+			<canvas id="garden"></canvas>
+			<div id="words">
+				<div id="messages">
+					MAS ILHAM :3
+					<div id="elapseClock"></div>
+				</div>
+				<div id="loveu">
+					I LOVE YOU SO MUCH<br/>
+					<div class="signature">- MILANYEVA</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script type="text/javascript">
+var offsetX = $("#loveHeart").width() / 2;
+var offsetY = $("#loveHeart").height() / 2 - 55;
+var together = new Date();
+together.setFullYear(2025, 1, 16); // Month is 0-indexed, so 1 = February
+together.setHours(9);
+together.setMinutes(30);
+together.setSeconds(0);
+together.setMilliseconds(0);
+
+if (!document.createElement('canvas').getContext) {
+	var msg = document.createElement("div");
+	msg.id = "errorMsg";
+	msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+"; 
+	document.body.appendChild(msg);
+	$("#code").css("display", "none")
+	$("#copyright").css("position", "absolute");
+	$("#copyright").css("bottom", "10px");
+	document.execCommand("stop");
+} else {
+	setTimeout(function () {
+		startHeartAnimation();
+	}, 5000);
+
+	timeElapse(together);
+	setInterval(function () {
+		timeElapse(together);
+	}, 500);
+
+	adjustCodePosition();
+	$("#code").typewriter();
+}
+</script>
+</body>
 </html>
